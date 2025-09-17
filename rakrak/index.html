@@ -1,0 +1,84 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Crush Personal Gallery</title>
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:white;
+      color:#0b0b0b;
+    }
+    .container {
+      max-width:1100px;
+      margin:36px auto;
+      padding:24px;
+    }
+    header {
+      text-align:center;
+      margin-bottom:28px;
+    }
+    h1 { font-size:28px; margin:0 0 8px; }
+    .lead { font-size:20px; margin:0; color:#111; }
+    .hero {
+      background:white;
+      border-radius:8px;
+      padding:30px 20px;
+      border:1px solid #f0f0f0;
+      margin-bottom:20px;
+    }
+    .hero .message { font-size:26px; font-weight:700; text-align:center; margin:0; }
+    .gallery {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:16px;
+    }
+    .card {
+      background:white;
+      border:1px solid #f3f3f3;
+      border-radius:8px;
+      overflow:hidden;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      padding:12px;
+    }
+    .card img {
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:6px;
+    }
+    @media (max-width:420px) {
+      .hero .message { font-size:20px; }
+      .card img { height:140px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Crush Personal Gallery</h1>
+      <p class="lead">A small collection of photos dedicated to someone special</p>
+    </header>
+
+    <section class="hero">
+      <p class="message">GUYS — THIS IS MY CRUSH PALA HAHA. I LOVE THIS GIRL SO MUCH.</p>
+    </section>
+
+    <section class="gallery" aria-label="Crush photos gallery">
+      <div class="card"><img src="photo1.jpg" alt="Photo 1 of my crush"></div>
+      <div class="card"><img src="photo2.jpg" alt="Photo 2 of my crush"></div>
+      <div class="card"><img src="photo3.jpg" alt="Photo 3 of my crush"></div>
+      <div class="card"><img src="photo4.jpg" alt="Photo 4 of my crush"></div>
+      <div class="card"><img src="photo5.jpg" alt="Photo 5 of my crush"></div>
+      <div class="card"><img src="photo6.jpg" alt="Photo 6 of my crush"></div>
+      <div class="card"><img src="photo7.jpg" alt="Photo 7 of my crush"></div>
+      <div class="card"><img src="photo8.jpg" alt="Photo 8 of my crush"></div>
+      <div class="card"><img src="photo9.jpg" alt="Photo 9 of my crush"></div>
+    </section>
+  </div>
+</body>
+</html>
